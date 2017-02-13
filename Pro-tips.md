@@ -1,66 +1,66 @@
 # Aliases
 
-## Subgenerators 
+### Subgenerators 
 
-#### Component
+##### Component
 
 Instead of using `component`, use `cmp`.
 
-#### Directive
+##### Directive
 
 Instead of using `directive`, use `dct`.
 
-#### Controller
+##### Controller
 
 Instead of using `controller`, use `ctrl`.
 
-#### Model 
+##### Model 
 
 Instead of using `model`, use `mde`.
 
-#### Service
+##### Service
 
 Instead of using `service`, use `svc`.
 
-#### Factory
+##### Factory
 
 Instead of using `factory`, use `fct`.
 
-#### Module
+##### Module
 
 Instead of using `module`, use `mdu`.
 
-#### Filter
+##### Filter
 
 Instead of using `filter`, use `flt`.
 
-#### Resource
+##### Resource
 
 Instead of using `resource`, use `rsc`.
 
-#### Pipe
+##### Pipe
 
 Instead of using `pipe`, use `pp`.
 
-#### Style
+##### Style
 
 Instead of using `style`, use `stl`.
 
-#### View 
+##### View 
 
 Instead of using `view`, use `vw`.
 
-#### Endpoint
+##### Endpoint
 
 Instead of using `endpoint`, use `edpt`.
 
 
-## Params
+### Params
 
-#### generate
+##### generate
 
 Instead of using `generate`, use either `gen` or `g`.
 
-#### --feature
+##### --feature
 
 Instead of using `--feature`, use either `--feat` or `ft`.
