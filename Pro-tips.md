@@ -51,3 +51,7 @@ Instead of using `view`, use `vw`.
 #### Endpoint
 
 Instead of using `endpoint`, use `edpt`.
+
+#### --feature
+
+Instead of using `--feature`, use either `--feat` or `ft`.
