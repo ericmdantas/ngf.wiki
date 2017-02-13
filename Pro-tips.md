@@ -30,7 +30,7 @@ Instead of using `module`, use `mdu`.
 
 #### Filter
 
-Instead of using `filter`, use `ft`.
+Instead of using `filter`, use `flt`.
 
 #### Resource
 
