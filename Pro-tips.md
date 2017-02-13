@@ -1,4 +1,6 @@
-## Aliases
+# Aliases
+
+## Subgenerators 
 
 #### Component
 
@@ -51,6 +53,9 @@ Instead of using `view`, use `vw`.
 #### Endpoint
 
 Instead of using `endpoint`, use `edpt`.
+
+
+## Params
 
 #### --feature
 
