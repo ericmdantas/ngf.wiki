@@ -13,4 +13,5 @@
 ##### Model
 ```shell
  # creates a new model called car
- $ ngf g model car --feat car```
+ $ ngf g model car --feat car
+```
