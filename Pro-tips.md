@@ -55,3 +55,7 @@ Instead of using `endpoint`, use `edpt`.
 #### --feature
 
 Instead of using `--feature`, use either `--feat` or `ft`.
+
+#### generate
+
+Instead of using `generate`, use either `gen` or `g`.
