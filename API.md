@@ -1,3 +1,10 @@
+##### Boilerplate
+```shell
+# creates the boilerplate by asking you some questions
+
+$ ngf
+```
+
 ##### Component
 ```shell
  # creates a new component called people_list_cmp
