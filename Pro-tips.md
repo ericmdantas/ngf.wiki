@@ -42,6 +42,10 @@ Instead of using `resource`, use `rsc`.
 
 Instead of using `pipe`, use `pp`.
 
+##### Decorator
+
+Instead of using `decorator`, use `dec`.
+
 ##### Style
 
 Instead of using `style`, use `stl`.
