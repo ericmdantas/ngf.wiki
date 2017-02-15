@@ -75,6 +75,13 @@ $ ngf
  $ ngf g controller car_controller --feat car
 ```
 
+##### Controller
+```shell
+ # creates a new decorator called car_decorator
+
+ $ ngf g decorator car_decorator --feat car
+```
+
 ##### Filter
 ```shell
  # creates a new filter called new_car_filter
