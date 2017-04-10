@@ -2,6 +2,8 @@
 
 ### Subgenerators 
 
+<details>
+
 ##### Component
 
 Instead of using `component`, use `cmp`.
@@ -58,8 +60,11 @@ Instead of using `view`, use `vw`.
 
 Instead of using `endpoint`, use `edpt`.
 
+</details>
 
 ### Params
+
+<details>
 
 ##### generate
 
@@ -68,3 +73,5 @@ Instead of using `generate`, use either `gen` or `g`.
 ##### --feature
 
 Instead of using `--feature`, use either `--feat` or `ft`.
+
+</details>
