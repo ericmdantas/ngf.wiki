@@ -1,6 +1,8 @@
+## Simple
+
 ##### Boilerplate
 ```shell
-# creates the boilerplate by asking you some questions
+# creates the boilerplate by answering some questions
 
 $ ngf
 ```
@@ -101,4 +103,24 @@ $ ngf
  # creates a new endpoint called car
 
  $ ngf g endpoint car --feat car
+```
+
+## Multiple 
+
+```shell
+# creates new components called p1cmp, p2cmp, and p3cmp, 
+
+$ ngf g cmp [p1cmp,p2cmp,p3cmp] --ft school
+```
+
+```shell
+# creates a new component, model and service called professor
+
+$ ngf g [cmp,mde,svc] professor --ft school
+```
+
+```shell
+# creates a new component, model and service for the professor type (with different suffixes)
+
+$ ngf g [cmp,mde,svc] [professor_cmp,_professor_model,professor_service] --ft school
 ```
