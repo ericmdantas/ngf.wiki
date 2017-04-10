@@ -126,7 +126,7 @@ $ ngf g [cmp,mde,svc] professor --ft school
 ```
 
 ```shell
-# creates a new component, model and service for the professor type (with different suffixes)
+# creates a new component, model and service for the professor type (different suffixes)
 
 $ ngf g [cmp,mde,svc] [professor_cmp,_professor_model,professor_service] --ft school
 ```
