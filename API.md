@@ -1,11 +1,13 @@
-## Simple
-
-##### Boilerplate
+## Boilerplate
 ```shell
 # creates the boilerplate by answering some questions
 
 $ ngf
 ```
+
+## Simple file creator
+
+<details>
 
 ##### Component
 ```shell
@@ -104,8 +106,12 @@ $ ngf
 
  $ ngf g endpoint car --feat car
 ```
+</details>
 
-## Multiple 
+
+## Multiple file creator
+
+<details>
 
 ```shell
 # creates new components called p1cmp, p2cmp, and p3cmp, 
@@ -124,3 +130,4 @@ $ ngf g [cmp,mde,svc] professor --ft school
 
 $ ngf g [cmp,mde,svc] [professor_cmp,_professor_model,professor_service] --ft school
 ```
+</details>
