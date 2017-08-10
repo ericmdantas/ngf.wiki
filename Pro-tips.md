@@ -72,6 +72,6 @@ Instead of using `generate`, use either `gen` or `g`.
 
 ##### --feature
 
-Instead of using `--feature`, use either `--feat` or `ft`.
+Instead of using `--feature`, use either `--feat` or `--ft`.
 
 </details>
